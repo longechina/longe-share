@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 不参与分享的内容
+posts/
+images/
+personal/
+node_modules/
