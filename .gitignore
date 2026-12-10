@@ -9,6 +9,10 @@ __MACOSX/
 
 # 不参与分享的内容
 posts/
-images/
 personal/
 node_modules/
+
+# 图片默认全不上传，只放行首页需要的主图
+images/*
+!images/hero-shinv.png
+!images/quoteblock.png
