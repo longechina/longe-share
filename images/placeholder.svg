@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F4F4F2"/>
+  <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="#E4E4E0" stroke-width="1"/>
+  <line x1="0" y1="0" x2="800" y2="600" stroke="#EAEAE6" stroke-width="1"/>
+  <line x1="800" y1="0" x2="0" y2="600" stroke="#EAEAE6" stroke-width="1"/>
+  <rect x="330" y="288" width="140" height="24" fill="#F4F4F2"/>
+  <text x="400" y="306" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="20" letter-spacing="6" fill="#B9B9B4">PLACEHOLDER</text>
+</svg>

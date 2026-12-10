@@ -16,3 +16,4 @@ node_modules/
 images/*
 !images/hero-shinv.png
 !images/quoteblock.png
+!images/placeholder.svg
